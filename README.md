@@ -69,8 +69,8 @@ All calculations were executed deterministically under **Python `3.12.16`** with
 ### Option A: Standard Python Virtual Environment (`venv`)
 
 ```bash
-git clone <https://github.com/andresb2002/QML_PROBLEM_1>
-cd <QML_PROBLEM_1>
+git clone https://github.com/andresb2002/QML_PROBLEM_1.git
+cd QML_PROBLEM_1
 
 python -m venv .venv
 # On Linux / macOS:
