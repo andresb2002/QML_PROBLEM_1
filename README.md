@@ -104,12 +104,3 @@ pip install -r requirements.txt
 All random initializations are fixed via `q.seed_rand(42)`. Running the notebook from top to bottom automatically creates `data/` and `figures/` (if not already present) and regenerates every `.csv` table and `.png` figure in the repository.
 
 ---
-
-## Summary of Core Numerical Results ($L = 12, j = 1.0$)
-
-| Instance | Field $b_x$ | Regime | Bond Dim $\chi$ | Energy per Site $E_0 / L$ | Central Magnetization $\langle X_{L/2} \rangle$ | Converged |
-| :---: | :---: | :--- | :---: | :---: | :---: | :---: |
-| **A** | `0.2` | Ferromagnetic ($g = 0.4$) | `8` | `-0.2409731231` | `0.2042696439` | `True` |
-| **B** | `0.5` | Quantum Critical ($g = 1.0$) | `4` | `-0.3109572326` | `0.6773538906` | `True` |
-| **B** | `0.5` | Quantum Critical ($g = 1.0$) | `8` | `-0.3109577303` | `0.6773567588` | `True` |
-| **C** | `0.8` | Paramagnetic ($g = 1.6$) | `8` | `-0.4365834955` | `0.8937344173` | `True` |
