@@ -2,8 +2,8 @@
 
 **Course:** Quantum Machine Learning (`107228`)  
 **Program:** Master's Degree in Quantum Science and Technologies (QST · CSIC / UIMP) — Academic Year 2026–2027  
-**Instructor:** Prof. Jara Juana Bermejo Vega 
-**Author:** Andrés Baños Quiroga
+**Instructor:** Prof. Jara Juana Bermejo Vega   
+**Author:** Andrés Baños Quiroga   
 **Reproducibility Seed:** `q.seed_rand(42)`
 
 ---
